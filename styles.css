@@ -71,6 +71,19 @@ body {
     font-size: 1.5rem;
     font-weight: 800;
     color: var(--primary-blue);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.logo-image {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    transition: var(--transition);
+}
+
+.logo-image:hover {
+    transform: scale(1.05);
 }
 
 .logo-icon {
